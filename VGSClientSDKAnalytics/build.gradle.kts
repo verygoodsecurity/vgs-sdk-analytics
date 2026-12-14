@@ -15,6 +15,8 @@ kotlin {
         namespace = "com.verygoodsecurity.sdk.analytics"
         compileSdk = 37
         minSdk = 23
+
+        withHostTest {}
     }
 
     val xcf = XCFramework()

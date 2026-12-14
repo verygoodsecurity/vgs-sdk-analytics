@@ -37,6 +37,10 @@ jobs:
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          # Default packages include the obsolete 'tools', which sdkmanager can no longer find.
+          # The runner already ships the SDK; this step only needs to accept licenses.
+          packages: ''
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v5
